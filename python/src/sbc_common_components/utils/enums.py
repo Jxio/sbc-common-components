@@ -71,6 +71,7 @@ class QueueMessageTypes(Enum):
     ROLE_CHANGED_NOTIFICATION = 'bc.registry.auth.roleChangedNotification'
     STAFF_REVIEW_ACCOUNT = 'bc.registry.auth.staffReviewAccount'
     STATEMENT_NOTIFICATION = 'bc.registry.payment.statementNotification'
+    STRR_ONLINE_BANKING_REMOVED = 'bc.registry.payment.strrOnlineBankingRemoved'
     TEAM_MEMBER_INVITED = 'bc.registry.auth.teamMemberInvited'
     TEAM_MEMBER_REMOVED = 'bc.registry.auth.teamMemberRemoved'
     TEAM_MODIFIED = 'bc.registry.auth.teamModified'
